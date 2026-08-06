@@ -1,3 +1,8 @@
 h1 {
     color: orange;
 }
+
+body {
+    font-family: poppins, sans-serif;
+    background-color: blue;
+}
